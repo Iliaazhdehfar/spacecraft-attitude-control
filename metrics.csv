@@ -1,0 +1,5 @@
+scenario,controller,settling_time_s,final_error_deg,peak_wheel_momentum_Nms,torque_saturated_s,control_effort_Nms
+nominal_slew,PD,40.3,0.0688,0.0772,1.3,0.3921
+nominal_slew,LQR,27.9,0.0386,0.0943,2.95,0.5289
+preloaded_wheels,PD,72.8,0.067,0.1504,22.25,0.7169
+preloaded_wheels,LQR,50.7,0.0386,0.1506,22.1,0.7696
